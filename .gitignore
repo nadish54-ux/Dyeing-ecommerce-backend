@@ -1,0 +1,17 @@
+# Dependencies
+node_modules/
+
+# Environment variables
+.env
+
+# Logs
+*.log
+logs/
+email_logs.txt
+test_output.txt
+test_output_2.txt
+test_models.txt
+
+# OS-specific
+.DS_Store
+Thumbs.db
